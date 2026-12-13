@@ -163,3 +163,6 @@ h1,h2,p{margin:0}
 
 /* Åk 7–9: ingen Kotten-figur */
 #kotten,.kotten-hud,#ov-bild{display:none}
+/* a long row of stars wraps instead of pushing the buttons off a phone screen */
+.hud-mitten{min-width:0;flex:1 1 auto}
+.stjarnor{max-width:100%;overflow-wrap:anywhere;text-align:center;line-height:1.15}

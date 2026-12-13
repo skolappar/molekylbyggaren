@@ -18,7 +18,7 @@
       atomer: [{ el: "H", x: .3, y: .5 }, { el: "Cl", x: .7, y: .5 }], bindningar: [[0, 1, 1]] },
 
     /* Nivå 2 – tre till fem atomer */
-    { niva: 2, namn: "Vatten", formel: "H2O", fakta: "Vatten är en syreatom och två väteatomer. Vinkeln mellan väteatomerna gör vattnet polariserat.",
+    { niva: 2, namn: "Vatten", formel: "H2O", fakta: "Vatten är en syreatom och två väteatomer. Vinkeln mellan väteatomerna gör vattenmolekylen polär.",
       atomer: [{ el: "O", x: .5, y: .42 }, { el: "H", x: .26, y: .68 }, { el: "H", x: .74, y: .68 }], bindningar: [[0, 1, 1], [0, 2, 1]] },
     { niva: 2, namn: "Ammoniak", formel: "NH3", fakta: "Ammoniak är en kväveatom och tre väteatomer. Den luktar starkt och används i gödsel.",
       atomer: [{ el: "N", x: .5, y: .42 }, { el: "H", x: .22, y: .7 }, { el: "H", x: .78, y: .7 }, { el: "H", x: .5, y: .16 }], bindningar: [[0, 1, 1], [0, 2, 1], [0, 3, 1]] },

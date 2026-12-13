@@ -7,7 +7,6 @@ window.__ROST = {
  "Kvävgas är två kväveatomer med trippelbindning – därför är den så svår att bryta.": "f9fd6bb5c0",
  "Väteklorid": "cf9503c056",
  "Väteklorid är en väteatom och en kloratom. I vatten blir den saltsyra.": "9817f82ecd",
- "Vatten är en syreatom och två väteatomer. Vinkeln mellan väteatomerna gör vattnet polariserat.": "76c3541068",
  "Ammoniak är en kväveatom och tre väteatomer. Den luktar starkt och används i gödsel.": "01a303246a",
  "Metan är en kolatom och fyra väteatomer. Det är huvudbeståndsdelen i naturgas.": "67371bda67",
  "Koldioxid är en kolatom och två syreatomer med dubbelbindningar. Växterna bygger socker av den.": "71d1aaae3c",
@@ -79,5 +78,6 @@ window.__ROST = {
  "Läs formeln: C₂H₄. Tryck på rätt grundämne i lådan.": "d022ed5109",
  "Läs formeln: C₂H₂. Tryck på rätt grundämne i lådan.": "d96bec6b68",
  "Läs formeln: CH₃OH. Tryck på rätt grundämne i lådan.": "07a75aaf0a",
- "Läs formeln: C₂H₅OH. Tryck på rätt grundämne i lådan.": "a26fe1a944"
+ "Läs formeln: C₂H₅OH. Tryck på rätt grundämne i lådan.": "a26fe1a944",
+ "Vatten är en syreatom och två väteatomer. Vinkeln mellan väteatomerna gör vattenmolekylen polär.": "770e2c463e"
 };
